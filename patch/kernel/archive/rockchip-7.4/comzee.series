@@ -1,0 +1,14 @@
+# Series from patches.comzee/
+	patches.comzee/478-0101-drm-lima-log-the-L2-MAX_READS-reset-value-and-make-i.patch
+	patches.comzee/478-0102-drm-lima-remember-which-page-directory-each-MMU-has-.patch
+	patches.comzee/478-0103-drm-lima-invalidate-the-L2-lines-of-page-tables-the-.patch
+	patches.comzee/478-0104-drm-lima-invalidate-the-L2-only-when-the-vendor-driv.patch
+	patches.comzee/478-0105-drm-lima-relaxed-register-writes-skipping-reset-valu.patch
+	patches.comzee/478-0106-drm-lima-start-the-next-task-from-the-IRQ-handler.patch
+	patches.comzee/478-0107-drm-lima-run-drm_sched-s-work-on-a-high-priority-wor.patch
+	patches.comzee/478-0108-drm-lima-per-task-GP-and-PP-hardware-performance-cou.patch
+	patches.comzee/478-0109-drm-lima-wait-for-every-L2-command-to-finish.patch
+	patches.comzee/478-0110-drm-lima-start-a-deferred-task-before-the-one-after-it.patch
+	patches.comzee/478-0111-drm-lima-quiesce-deferred-starts-before-timeout-reset.patch
+	patches.comzee/604-0001-drm-lima-report-client-engine-time-and-memory.patch
+	patches.comzee/666-0001-drm-lima-expose-buffer-memory-snapshot.patch

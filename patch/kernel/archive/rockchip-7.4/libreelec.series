@@ -2,7 +2,6 @@
 	patches.libreelec/rockchip-0001-LOCAL-arm64-fix-Kodi-sysinfo-CPU-information.patch
 	patches.libreelec/rockchip-0002-FROMLIST-v1-mmc-core-set-initial-signal-voltage-on-p.patch
 	patches.libreelec/rockchip-0003-WIP-1000-drm-rockchip-vop-filter-interlaced-modes.patch
-	patches.libreelec/rockchip-0004-WIP-1000-drm-rockchip-dw-hdmi-encoder-error-handling.patch
 	patches.libreelec/rockchip-0005-WIP-1000-drm-rockchip-vop-split-rk3288-vop.patch
 	patches.libreelec/rockchip-0006-WIP-1000-ARM-dts-rockchip-split-rk3288-vop.patch
 	patches.libreelec/rockchip-0007-WIP-1000-drm-bridge-dw-hdmi-add-mtmdsclock-parameter.patch
@@ -10,7 +9,6 @@
 	patches.libreelec/rockchip-0009-WIP-1000-drm-bridge-dw-hdmi-add-mpll_cfg_420-for-ycb.patch
 	patches.libreelec/rockchip-0010-WIP-1000-drm-rockchip-dw-hdmi-add-YCbCr420-mpll-cfg-.patch
 	patches.libreelec/rockchip-0011-WIP-1000-drm-rockchip-dw-hdmi-add-YCbCr420-mpll-cfg-.patch
-	patches.libreelec/rockchip-0012-WIP-1000-drm-rockchip-dw-hdmi-add-bridge-and-switch-.patch
 	patches.libreelec/rockchip-0013-WIP-1000-drm-rockchip-vop-add-immutable-zpos-propert.patch
 	patches.libreelec/rockchip-0014-WIP-1000-drm-rockchip-vop-add-plane-color-properties.patch
 	patches.libreelec/rockchip-0015-WIP-1000-HACK-clk-rockchip-rk3288-dedicate-npll-for-.patch
@@ -18,10 +16,7 @@
 	patches.libreelec/rockchip-0017-WIP-1000-HACK-clk-rockchip-rk3399-dedicate-vpll-for-.patch
 	patches.libreelec/rockchip-0018-WIP-1000-HACK-dts-rockchip-do-not-use-vopl-for-hdmi.patch
 	patches.libreelec/rockchip-0019-WIP-1000-drm-bridge-dw-hdmi-limit-mode-and-bus-forma.patch
-	patches.libreelec/rockchip-0020-WIP-1000-drm-rockchip-dw_hdmi-add-10-bit-rgb-bus-for.patch
 	patches.libreelec/rockchip-0021-WIP-1000-drm-dw-hdmi-add-content-type-connector-prop.patch
-	patches.libreelec/rockchip-0022-WIP-1000-drm-rockchip-add-yuv444-support.patch
-	patches.libreelec/rockchip-0023-WIP-1000-drm-rockchip-add-yuv420-support.patch
 	patches.libreelec/rockchip-0024-WIP-1000-drm-rockchip-enable-ycbcr_420_allowed-and-y.patch
 	patches.libreelec/rockchip-0025-WIP-1000-drm-bridge-dw-hdmi-fix-RGB-to-YUV-color-spa.patch
 	patches.libreelec/rockchip-0026-WIP-1000-media-cec-adap-add-debounce-support-when-se.patch

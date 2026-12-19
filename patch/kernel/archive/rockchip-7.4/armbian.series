@@ -3,7 +3,6 @@
 	patches.armbian/clk-rk322x-composite-mmc-clk.patch
 	patches.armbian/driver-rk322x-audio-codec.patch
 	patches.armbian/driver-rk3288-gpiomem.patch
-	patches.armbian/driver-tinkerboard-alc4040-codec.patch
 	patches.armbian/drm-fix-gem-memory-leak.patch
 	patches.armbian/drm-rk322x-plane-overlay.patch
 	patches.armbian/drm-rk322x-yuv-10bit-modes.patch
@@ -46,7 +45,6 @@
 	patches.armbian/ir-keymap-rk322x-box.patch
 	patches.armbian/ir-keymap-xt-q8l-v10.patch
 	patches.armbian/misc-tinkerboard-spi-interface.patch
-	patches.armbian/mmc-tinkerboard-sdmmc-reboot-fix.patch
 	patches.armbian/rk322x-dmc-driver-01-sipv2-calls.patch
 	patches.armbian/rk322x-dmc-driver-02-sip-constants.patch
 	patches.armbian/rk322x-dmc-driver-03-dfi-driver.patch
